@@ -1064,7 +1064,7 @@
       story.style.setProperty('--card-scale', scale);
     }
 
-    // Light days (1-2 tiles): drop the schedule about a third of the way into the empty space so the card isn't stuck at the top
+    // Light days (1-2 tiles): add a little breathing room under the day title
     const sched = document.getElementById('scheduleOut');
     sched.style.marginTop = '';
     const tiles = sched.children.length;
@@ -1073,7 +1073,7 @@
       const last = (noteEl && noteEl.style.display !== 'none' && noteEl.textContent) ? noteEl : sched;
       const bottom = last.getBoundingClientRect().bottom - story.getBoundingClientRect().top;
       const free = 1920 - 38 - bottom;
-      if (free > 120) sched.style.marginTop = Math.round(free * 0.33) + 'px';
+      if (free > 160) sched.style.marginTop = '90px';   // a bit of breathing room under the day title
     }
 
     story.style.transform = prevTransform;
