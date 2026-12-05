@@ -1,31 +1,8 @@
 {
-  "generatedAt": "2026-12-05T00:13:41.855Z",
+  "generatedAt": "2026-12-05T07:58:29.587Z",
   "source": "https://swet-studio.recess.tv/embed/checkout/explore?displayClassIrl=list&hideMenu=true&class_type=IRL&displayDays=14",
   "timezone": "America/New_York",
   "schedule": {
-    "2026-12-04": [
-      {
-        "time": "7:30 AM",
-        "name": "Yoga",
-        "instructor": "Ally",
-        "level": "All Level",
-        "signature": false
-      },
-      {
-        "time": "5:30 PM",
-        "name": "The Practice",
-        "instructor": "Lead",
-        "level": "All Level",
-        "signature": false
-      },
-      {
-        "time": "6:30 PM",
-        "name": "Restore + Meditate",
-        "instructor": "Phlips",
-        "level": "All Level",
-        "signature": false
-      }
-    ],
     "2026-12-05": [
       {
         "time": "9:00 AM",
@@ -153,8 +130,31 @@
         "instructor": "Bonnie",
         "level": "Intermediate",
         "signature": false
+      },
+      {
+        "time": "6:30 PM",
+        "name": "Yoga",
+        "instructor": "Ally",
+        "level": "All Level",
+        "signature": false
+      },
+      {
+        "time": "7:30 PM",
+        "name": "Restore + Meditate",
+        "instructor": "Sara",
+        "level": "All Level",
+        "signature": false
       }
     ],
-    "2026-12-10": []
+    "2026-12-10": [
+      {
+        "time": "8:00 AM",
+        "name": "Stretch",
+        "instructor": "Bonnie",
+        "level": "All Level",
+        "signature": false
+      }
+    ],
+    "2026-12-11": []
   }
 }
