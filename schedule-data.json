@@ -1,36 +1,20 @@
 {
-  "generatedAt": "2026-12-15T11:32:39.890Z",
+  "generatedAt": "2026-12-16T05:15:25.857Z",
   "source": "https://swet-studio.recess.tv/embed/checkout/explore?displayClassIrl=list&hideMenu=true&class_type=IRL&displayDays=14",
   "timezone": "America/New_York",
   "schedule": {
-    "2026-12-15": [
-      {
-        "time": "5:30 PM",
-        "name": "Beginner",
-        "instructor": "Bonnie",
-        "level": "All Level",
-        "signature": false
-      },
-      {
-        "time": "6:30 PM",
-        "name": "Poses",
-        "instructor": "Bonnie",
-        "level": "Intermediate",
-        "signature": false
-      }
-    ],
     "2026-12-16": [
       {
         "time": "5:30 PM",
         "name": "Pilates",
-        "instructor": "Bonnie",
+        "instructor": "BS Bonnie",
         "level": "Intermediate",
         "signature": false
       },
       {
         "time": "7:30 PM",
         "name": "Restore + Meditate",
-        "instructor": "Sara",
+        "instructor": "SS Sara",
         "level": "All Level",
         "signature": false
       }
@@ -39,7 +23,7 @@
       {
         "time": "8:00 AM",
         "name": "Stretch",
-        "instructor": "Bonnie",
+        "instructor": "BS Bonnie",
         "level": "All Level",
         "signature": false
       },
@@ -78,7 +62,7 @@
       {
         "time": "9:00 AM",
         "name": "Gentle Stretch",
-        "instructor": "Bonnie",
+        "instructor": "BS Bonnie",
         "level": "All Level",
         "signature": false
       },
@@ -108,13 +92,6 @@
       {
         "time": "9:00 AM",
         "name": "Yoga",
-        "instructor": "alicia",
-        "level": "All Level",
-        "signature": false
-      },
-      {
-        "time": "9:30 AM",
-        "name": "Swet X Bar Social Run",
         "instructor": "alicia",
         "level": "All Level",
         "signature": false
@@ -155,6 +132,29 @@
         "signature": false
       }
     ],
-    "2026-12-21": []
+    "2026-12-21": [
+      {
+        "time": "8:00 AM",
+        "name": "Pilates",
+        "instructor": "BS Bonnie",
+        "level": "Intermediate",
+        "signature": false
+      },
+      {
+        "time": "5:30 PM",
+        "name": "Beginner",
+        "instructor": "Khadija",
+        "level": "All Level",
+        "signature": false
+      },
+      {
+        "time": "6:30 PM",
+        "name": "Fly",
+        "instructor": "Nai",
+        "level": "Advanced",
+        "signature": true
+      }
+    ],
+    "2026-12-22": []
   }
 }
