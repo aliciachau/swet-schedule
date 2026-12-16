@@ -38,7 +38,8 @@ $('.embed-checkout-list-day-header').each((_, header) => {
     if (row.hasClass('item-row')) {
       const rawName = row.find('.name').first().text().trim();
       const rawTime = row.find('.datetime').first().text().trim();
-      const instructor = row.find('.instructor').first().text().replace(/\s+/g, ' ').trim();
+      const rawInstructor = row.find('.instructor').first().text().replace(/\s+/g, ' ').trim();
+    const instructor = rawInstructor.replace(/^[A-Z]{1,3}\s+(?=[A-Z][a-z])/, '').replace(/^alicia$/i, 'Alicia').trim();
 
       if (rawName && rawTime) {
         const segments = rawName.split('|').map(value => value.trim()).filter(Boolean);
