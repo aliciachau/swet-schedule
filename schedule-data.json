@@ -1,31 +1,8 @@
 {
-  "generatedAt": "2026-12-20T02:25:32.060Z",
+  "generatedAt": "2026-12-20T08:45:48.051Z",
   "source": "https://swet-studio.recess.tv/embed/checkout/explore?displayClassIrl=list&hideMenu=true&class_type=IRL&displayDays=14",
   "timezone": "America/New_York",
   "schedule": {
-    "2026-12-19": [
-      {
-        "time": "9:00 AM",
-        "name": "Gentle Stretch",
-        "instructor": "Bonnie",
-        "level": "All Level",
-        "signature": false
-      },
-      {
-        "time": "10:00 AM",
-        "name": "Barre",
-        "instructor": "aS alicia",
-        "level": "All Level",
-        "signature": false
-      },
-      {
-        "time": "11:00 AM",
-        "name": "Beginner",
-        "instructor": "aS alicia",
-        "level": "All Level",
-        "signature": false
-      }
-    ],
     "2026-12-20": [
       {
         "time": "9:00 AM",
@@ -154,6 +131,29 @@
         "name": "Yoga",
         "instructor": "Caitlin",
         "level": "All Level",
+        "signature": false
+      },
+      {
+        "time": "10:00 AM",
+        "name": "Pilates",
+        "instructor": "Caitlin",
+        "level": "Intermediate",
+        "signature": false
+      },
+      {
+        "time": "11:15 AM",
+        "name": "Beginner",
+        "instructor": "Caitlin",
+        "level": "All Level",
+        "signature": false
+      }
+    ],
+    "2026-12-28": [
+      {
+        "time": "8:00 AM",
+        "name": "Pilates",
+        "instructor": "Bonnie",
+        "level": "Intermediate",
         "signature": false
       }
     ],
